@@ -1,5 +1,5 @@
 ## Goal
-A working web app that displays poll questions, allows a visitor to select a poll question and choose from a list of responses. Application correctly displays the number of "votes" for each choice in the selected poll question. Results persist across restarts of the application.
+A functional web application that shows poll questions and gives users the option to select one from a selection of choices. The number of "votes" for each option in the selected poll question is accurately displayed by the application. Results hold up after an application restart.
 
 ## Feature
 1. Display a page showing a list of current poll questions.
