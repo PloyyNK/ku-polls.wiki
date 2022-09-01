@@ -1,13 +1,13 @@
 # Background
 
-KU staff and students often want to conduct polls or surveys within KU or a community inside of KU. These polls or surveys provide input for making decisions, planning events, and learning others' preferences and ideas.
+In a community inside KU, staff and students frequently seek to conduct polls or surveys. These polls and surveys offer information for decision-making, event planning, and discovering people's preferences and viewpoints.
 
-The most common poll/survey questions are multiple choice, where the poll taker selects from a list of choices. Some poll questions accept a free-form textual response.
+Multiple choice questions, where the respondent chooses from a list of options, are the most prevalent in polls and surveys. A free-form text response is allowed for some poll questions.
 
-There are applications for this on the Internet, such as Google Forms and SurveyMonkey, but they all have limitations or unwanted features.
-Google Forms is clumsy and has no automatic way to set a start and end date.
+On the internet, there are programs for this, such Google Forms and SurveyMonkey, but they all have restrictions or extra features.
+Because there is no automatic method for setting a start and end date for Google Forms, it is difficult.
 
-SurveyMonkey has limits on free forms, including limits on the number of survey items and number of responses. And no way to limit respondents to people at KU.
+Free forms on SurveyMonkey are subject to restrictions, such as caps on the amount of survey items and replies. And there is no way to restrict responses to those from KU.
 
 # Vision
 
