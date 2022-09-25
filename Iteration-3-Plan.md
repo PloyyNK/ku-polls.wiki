@@ -4,3 +4,4 @@ To submit and change vote (during poll's voting period), only authenticated user
 ## Feature
 1. Login and Logout page.
 2. pre-selected for their previous vote.
+3. One user can vote once per question.
